@@ -17,9 +17,9 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="https://phm.dev"><img src="./assets/phantom-fleet-overview.svg" alt="Phantom sample workspace showing provider logos, weekly usage resets, quota trends, active sessions, worker machines, model routing, and agent chat, search and computer use." width="100%"></a>
+<a href="https://phm.dev"><img src="./assets/phantom-fleet-overview.svg" alt="Phantom sample workspace with resource balances in the left sidebar, fleet metrics, an agent and sub-agent topology, chat and tools, running sessions, usage trends, and worker load." width="100%"></a>
 
-<sub>Phantom Fleet overview, shown with sample data. Quotas, sessions, router decisions, and agent activity are illustrative. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
+<sub>Phantom Fleet overview, shown with sample data. Resource balances, session counts, agent activity, and trends are illustrative. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
 
