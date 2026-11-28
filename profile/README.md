@@ -7,11 +7,11 @@
 <p align="center"><b>The open-source engineering fleet behind AshlrAI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
 
 <p align="center">
-  <a href="https://phm.dev">Phantom</a> &nbsp;·&nbsp;
-  <a href="#the-open-source-ecosystem">Open-source tools</a> &nbsp;·&nbsp;
-  <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp;
-  <a href="#digital-masonry-in-the-real-world">About AshlrAI</a>
+  <a href="https://github.com/ashlrai/phantom"><img src="./assets/ecosystem-logos/phantom-workbench-logo.svg" width="17" height="17" alt=""> Phantom</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom-secrets"><img src="./assets/ecosystem-logos/phantom-logo.svg" width="17" height="17" alt=""> Phantom Secrets</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/locus"><img src="./assets/ecosystem-logos/locus-logo.svg" width="17" height="17" alt=""> Locus</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/lexicon"><img src="./assets/ecosystem-logos/lexicon-logo.svg" width="17" height="17" alt=""> Lexicon</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-md"><img src="./assets/ecosystem-logos/ashlr-md-logo.svg" width="17" height="17" alt=""> Ashlr MD</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-stack"><img src="./assets/ecosystem-logos/stack-logo.svg" width="17" height="17" alt=""> Ashlr Stack</a><br>
+  <a href="https://github.com/ashlrai/ashlr-plugin"><img src="./assets/ecosystem-logos/plugin-logo.svg" width="17" height="17" alt=""> Ashlr Plugin</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/binshield"><img src="./assets/ecosystem-logos/binshield-logo.svg" width="17" height="17" alt=""> BinShield</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/morphkit"><img src="./assets/ecosystem-logos/morphkit-logo.svg" width="17" height="17" alt=""> Morphkit</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlrcode"><img src="./assets/ecosystem-logos/ashlrcode-logo.svg" width="17" height="17" alt=""> AshlrCode</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/webfetch"><img src="./assets/ecosystem-logos/webfetch-logo.svg" width="17" height="17" alt=""> WebFetch</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-core-efficiency"><img src="./assets/ecosystem-logos/core-efficiency-mark.svg" width="17" height="17" alt=""> Core Efficiency</a>
 </p>
+
+<p align="center"><sub><a href="#the-open-source-ecosystem">Project websites and live stars</a> &nbsp;·&nbsp; <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp; <a href="https://ashlr.ai">ashlr.ai</a></sub></p>
 
 ## Phantom: build the open-source software factory
 
