@@ -17,11 +17,13 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with resource balances in the left sidebar, fleet metrics, an agent and sub-agent topology, chat and tools, running sessions, usage trends, and worker load." width="100%"></a>
+<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with 362 merges in 24 hours, 28 running sessions, 336 active subagents, a resource pool for subscription, API, SDK, cloud and local capacity, and an owner inbox with the Leader model, context meter, and dictation." width="100%"></a>
 
-<sub>Phantom Fleet overview, shown with sample data. Resource balances, session counts, agent activity, and trends are illustrative. <a href="./assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
+<sub>Phantom Fleet overview with sample data: 362 merges in 24 hours, 28 running sessions, and 336 active subagents. These are illustrative metrics, not measured throughput or capacity. <a href="./assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
+
+The **owner inbox** is the human’s front door to the Leader: ask for evidence, offer direction, or step in without taking over every session. Phantom keeps one [owner thread across configured channels](https://github.com/ashlrai/phantom/blob/master/docs/OWNER-THREAD.md); the workspace above shows how dictation, model, and context cues can sit next to it.
 
 ### Bring the agents and compute you already have
 
@@ -64,9 +66,9 @@ Projects are ordered by how they fit the Phantom workflow. Start with Phantom to
 </tbody>
 </table>
 
-<img src="./assets/portable/ashlr-ecosystem-stars.png" width="100%" alt="AshlrAI’s twelve featured projects with 62 total GitHub stars in the November 28, 2026 snapshot. Per-project live badges are below.">
+<img src="./assets/portable/ashlr-ecosystem-stars.png" width="100%" alt="AshlrAI’s twelve featured projects with 62 total GitHub stars in the November 28, 2026 snapshot. See the table above for live per-project badges.">
 
-<sub>Nov 28, 2026 GitHub search snapshot: 62 stars across the twelve repositories below. This is a sum of repository counts, not unique people or a measure of usage. Live badges may differ. If a badge does not load, its repo page always shows the current star count. The product logos use <a href="https://ashlr.ai">AshlrAI’s website assets</a> where available.</sub>
+<sub>Nov 28, 2026 GitHub search snapshot: 62 stars across the twelve repositories above. This is a sum of repository counts, not unique people or a measure of usage. Live badges may differ. If a badge does not load, its repo page always shows the current star count. The product logos use <a href="https://ashlr.ai">AshlrAI’s website assets</a> where available.</sub>
 
 **[Browse every public repository →](https://github.com/orgs/ashlrai/repositories?type=public)** &nbsp; · &nbsp; **[Developer tools →](https://ashlr.ai/developer-tools)**
 

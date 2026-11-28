@@ -1,6 +1,6 @@
 # Phantom profile visual credits
 
-The Fleet cover is an editorial image edit based on Phantom’s [real fixture capture](https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png). The explanatory and sample workspace diagrams are original AshlrAI artwork. The console uses illustrative workspace data, not customer or fleet telemetry. Real UI captures are linked from the profile.
+The Fleet cover is an editorial image edit based on Phantom’s [real fixture capture](https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png). The explanatory and sample workspace diagrams are original AshlrAI artwork. The console uses illustrative workspace data, not customer or fleet telemetry. Real UI captures are linked from the profile. Model labels in the sample use the published [Ollama Qwen3.8 27B tag](https://ollama.com/library/qwen3.8%3A27b) and [Thinking Machines Lab Inkling 2 Mini model card](https://huggingface.co/thinkingmachines/Inkling-2-Mini); neither label claims a running deployment or a supported adapter.
 
 The seven provider marks are reused from [Phantom’s provider artwork](https://github.com/ashlrai/phantom/blob/master/site/assets/provider-marks-SOURCES.md). Claude, OpenAI, Grok, Gemini, Ollama and Cursor geometry is from Lobe Icons, reused under the MIT license below. Devin comes from its [published SVG](https://devin.ai/favicon.svg). Provider trademarks identify their owners and do not imply endorsement or affiliation.
 
