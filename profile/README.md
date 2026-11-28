@@ -17,7 +17,7 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with 362 merges in 24 hours, 28 running sessions, 336 active subagents, a provider-grouped resource pool with separate subscription quotas and organization API credits, CPU and RAM for each worker, and an owner inbox with the Leader model, context meter, and dictation." width="100%"></a>
+<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with 362 merges in 24 hours, 28 running sessions, 336 active subagents, a provider-grouped resource pool with separate subscription quotas and organization API credits, CPU and RAM for each worker, a shared tool shelf, and an owner inbox with the Leader model, context meter, and dictation." width="100%"></a>
 
 <sub>Phantom Fleet overview with sample data: 362 merges in 24 hours, 28 running sessions, and 336 active subagents. These are illustrative metrics, not measured throughput or capacity. <a href="./assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
@@ -27,6 +27,7 @@ The **owner inbox** is the human’s front door to the Leader: ask for evidence,
 
 ### Bring the agents and compute you already have
 
+- **Give agents a common tool shelf.** The goal is one place to discover MCP servers, CLIs, skills, plugins, and connectors, with shared project context and durable handoffs. Teams can already use Phantom’s [toolchain](https://github.com/ashlrai/phantom/blob/master/docs/AGENT-TOOLCHAIN.md) and [agent bus](https://github.com/ashlrai/phantom/blob/master/docs/AGENT-BUS.md). Each agent still needs a compatible adapter, local readiness, and the right scope; discovering a tool never shares credentials or grants access.
 - **Connect computers.** Enroll laptops, desktops, and other eligible workers. See which machines are reachable, what they can run, and which are busy. A machine that stopped reporting should be shown as unknown, not counted as spare capacity.
 - **Pool resources.** Bring together eligible subscription CLIs, API-backed models, cloud sessions, and local models. Work with Claude Code, Codex, Devin, Grokbot, and Cursor where the relevant integration supports it. An integration can be a worker, a handoff path, or a read-only signal, depending on the provider and setup.
 - **Route and balance the work.** Match a task to a model and machine with the right capabilities, permissions, and capacity. The model router and resource load balancer make account limits, machine load, and job priority part of the decision. When a worker stops, the goal is to hand off from a verified checkpoint rather than begin the job again.
