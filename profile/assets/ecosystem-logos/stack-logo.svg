@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="stack-title">
+  <title id="stack-title">Ashlr Stack — connected service layers</title>
+  <rect width="64" height="64" rx="14" fill="#11141B"/>
+  <!-- One continuous S: service layers connected into a single development stack. -->
+  <path d="M22 12h33L44 23H28l-5 5h21l11 11-13 13H9l11-11h16l5-5H20L9 25Z" fill="#FF9248"/>
+</svg>
