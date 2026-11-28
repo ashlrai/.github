@@ -7,19 +7,19 @@
 <p align="center"><b>The open-source engineering fleet behind AshlrAI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
 
 <p align="center">
-  <a href="https://phm.dev">Phantom</a> &nbsp;·&nbsp;
-  <a href="#the-open-source-ecosystem">Open-source tools</a> &nbsp;·&nbsp;
-  <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp;
-  <a href="#digital-masonry-in-the-real-world">About AshlrAI</a>
+  <a href="https://github.com/ashlrai/phantom"><img src="./assets/ecosystem-logos/phantom-workbench-logo.svg" width="17" height="17" alt=""> Phantom</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom-secrets"><img src="./assets/ecosystem-logos/phantom-logo.svg" width="17" height="17" alt=""> Phantom Secrets</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/locus"><img src="./assets/ecosystem-logos/locus-logo.svg" width="17" height="17" alt=""> Locus</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/lexicon"><img src="./assets/ecosystem-logos/lexicon-logo.svg" width="17" height="17" alt=""> Lexicon</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-md"><img src="./assets/ecosystem-logos/ashlr-md-logo.svg" width="17" height="17" alt=""> Ashlr MD</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-stack"><img src="./assets/ecosystem-logos/stack-logo.svg" width="17" height="17" alt=""> Ashlr Stack</a><br>
+  <a href="https://github.com/ashlrai/ashlr-plugin"><img src="./assets/ecosystem-logos/plugin-logo.svg" width="17" height="17" alt=""> Ashlr Plugin</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/binshield"><img src="./assets/ecosystem-logos/binshield-logo.svg" width="17" height="17" alt=""> BinShield</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/morphkit"><img src="./assets/ecosystem-logos/morphkit-logo.svg" width="17" height="17" alt=""> Morphkit</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlrcode"><img src="./assets/ecosystem-logos/ashlrcode-logo.svg" width="17" height="17" alt=""> AshlrCode</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/webfetch"><img src="./assets/ecosystem-logos/webfetch-logo.svg" width="17" height="17" alt=""> WebFetch</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-core-efficiency"><img src="./assets/ecosystem-logos/core-efficiency-mark.svg" width="17" height="17" alt=""> Core Efficiency</a>
 </p>
+
+<p align="center"><sub><a href="#the-open-source-ecosystem">Project websites and live stars</a> &nbsp;·&nbsp; <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp; <a href="https://ashlr.ai">ashlr.ai</a></sub></p>
 
 ## Phantom: build the open-source software factory
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="https://phm.dev"><img src="./assets/phantom-fleet-overview.svg" alt="Phantom sample workspace showing provider logos, weekly usage resets, quota trends, active sessions, worker machines, model routing, and agent chat, search and computer use." width="100%"></a>
+<a href="https://phm.dev"><img src="./assets/phantom-fleet-overview.svg" alt="Phantom sample workspace with resource balances in the left sidebar, fleet metrics, an agent and sub-agent topology, chat and tools, running sessions, usage trends, and worker load." width="100%"></a>
 
-<sub>Phantom Fleet overview, shown with sample data. Quotas, sessions, router decisions, and agent activity are illustrative. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
+<sub>Phantom Fleet overview, shown with sample data. Resource balances, session counts, agent activity, and trends are illustrative. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
 
