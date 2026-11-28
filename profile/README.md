@@ -17,9 +17,9 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="https://phm.dev"><img src="./assets/phantom-fleet-console.svg" alt="Illustrated Phantom console showing Claude Code, OpenAI Codex, Grok, Gemini, Devin, Cursor and Ollama alongside active tasks, quota and three workers." width="100%"></a>
+<a href="https://phm.dev"><img src="./assets/phantom-fleet-capture.webp" alt="Edited Phantom Fleet capture with the real navigation, agent lanes, messages, and resource panel populated by demo fixtures." width="100%"></a>
 
-<sub>Product illustration based on Phantom’s layout. Usage, reset clocks, and workloads are sample data. See actual UI captures below.</sub>
+<sub>Editorial treatment of a real Phantom Fleet capture, recorded with an isolated demo workspace. No live provider or customer data. [Unedited capture](https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png).</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
 
@@ -42,8 +42,14 @@ We run AshlrAI’s own engineering work through Phantom. We want an agent-run en
 
 <sub>Provider marks identify their respective tools. What you can run depends on your setup and permissions. <a href="./assets/phantom-visual-credits.md">Visual credits</a>.</sub>
 
+### What a connected workspace can show
+
+<img src="./assets/phantom-fleet-console.svg" alt="Sample resource dashboard with Claude Code Max and Fable quota windows, OpenAI Codex and Grokbot reset times, local compute, running sessions, and a 24-hour usage history." width="100%">
+
+<sub>Illustrative workspace. Account plans, reset times, percentages, activity, and machine load are examples, not live telemetry. Availability varies by integration.</sub>
+
 <details>
-<summary>See the real product UI: Fleet and durable agent messages</summary>
+<summary>See the unedited product screenshots: Fleet and durable agent messages</summary>
 
 The screenshots below were captured from the Phantom UI with isolated sample data.
 
@@ -60,9 +66,9 @@ The screenshots below were captured from the Phantom UI with isolated sample dat
 
 Projects are ordered by how they fit the Phantom workflow. Start with Phantom to coordinate the work. Add Phantom Secrets for credentials and Locus for account identity. Pick the other tools where they fit your workflow; they are not required to run Phantom.
 
-<img src="./assets/ashlr-ecosystem-stars.svg" width="100%" alt="AshlrAI’s nine featured projects, grouped by role, with 52 total GitHub stars in the November 28, 2026 snapshot. Per-project live badges are below.">
+<img src="./assets/ashlr-ecosystem-stars.svg" width="100%" alt="AshlrAI’s twelve featured projects with 62 total GitHub stars in the November 28, 2026 snapshot. Per-project live badges are below.">
 
-<sub>Nov 28, 2026 GitHub search snapshot: 52 stars across the nine repositories below. This is a sum of repository counts, not unique people or a measure of usage. Live badges may differ. The project marks match the <a href="https://ashlr.ai">AshlrAI website carousel</a>.</sub>
+<sub>Nov 28, 2026 GitHub search snapshot: 62 stars across the twelve repositories below. This is a sum of repository counts, not unique people or a measure of usage. Live badges may differ. The product logos use <a href="https://ashlr.ai">AshlrAI’s website assets</a> where available.</sub>
 
 <table>
 <thead><tr><th>Logo</th><th align="left">Project · what it does</th><th align="left">Website</th><th>Live stars</th></tr></thead>
@@ -76,6 +82,9 @@ Projects are ordered by how they fit the Phantom workflow. Start with Phantom to
 <tr><td align="center"><a href="https://github.com/ashlrai/ashlr-plugin"><img src="./assets/ecosystem-logos/plugin-logo.svg" alt="Ashlr Plugin visual" width="48"></a></td><td><strong>07 · <a href="https://github.com/ashlrai/ashlr-plugin">Ashlr Plugin</a></strong><br>Replace verbose tool calls with compact ones in Claude Code and Codex, and see where context goes.</td><td><a href="https://plugin.ashlr.ai">plugin.ashlr.ai</a></td><td><a href="https://github.com/ashlrai/ashlr-plugin"><img src="https://img.shields.io/github/stars/ashlrai/ashlr-plugin?style=flat&amp;label=Stars&amp;color=3563e9" alt="Ashlr Plugin GitHub stars"></a></td></tr>
 <tr><td align="center"><a href="https://github.com/ashlrai/binshield"><img src="./assets/ecosystem-logos/binshield-logo.svg" alt="BinShield visual" width="48"></a></td><td><strong>08 · <a href="https://github.com/ashlrai/binshield">BinShield</a></strong><br>Inspect npm install scripts and native package binaries in CI before they become part of your build.</td><td><a href="https://binshield.dev">binshield.dev</a></td><td><a href="https://github.com/ashlrai/binshield"><img src="https://img.shields.io/github/stars/ashlrai/binshield?style=flat&amp;label=Stars&amp;color=3563e9" alt="BinShield GitHub stars"></a></td></tr>
 <tr><td align="center"><a href="https://github.com/ashlrai/morphkit"><img src="./assets/ecosystem-logos/morphkit-logo.svg" alt="Morphkit visual" width="48"></a></td><td><strong>09 · <a href="https://github.com/ashlrai/morphkit">Morphkit</a></strong><br>Turn React and TypeScript projects into native SwiftUI projects you can inspect and finish in Xcode.</td><td><a href="https://morphkit.dev">morphkit.dev</a></td><td><a href="https://github.com/ashlrai/morphkit"><img src="https://img.shields.io/github/stars/ashlrai/morphkit?style=flat&amp;label=Stars&amp;color=3563e9" alt="Morphkit GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/ashlrcode"><img src="./assets/ecosystem-logos/ashlrcode-logo.svg" alt="AshlrCode visual" width="48"></a></td><td><strong>10 · <a href="https://github.com/ashlrai/ashlrcode">AshlrCode</a></strong><br>Multi-provider terminal coding agent with repository tools, resumable sessions, and MCP connections.</td><td><a href="https://ashlr.ai/ashlrcode">ashlr.ai/ashlrcode</a></td><td><a href="https://github.com/ashlrai/ashlrcode"><img src="https://img.shields.io/github/stars/ashlrai/ashlrcode?style=flat&amp;label=Stars&amp;color=3563e9" alt="AshlrCode GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/webfetch"><img src="./assets/ecosystem-logos/webfetch-logo.svg" alt="WebFetch visual" width="48"></a></td><td><strong>11 · <a href="https://github.com/ashlrai/webfetch">WebFetch</a></strong><br>Find images from multiple sources and keep their license and attribution metadata with the result.</td><td><a href="https://getwebfetch.com">getwebfetch.com</a></td><td><a href="https://github.com/ashlrai/webfetch"><img src="https://img.shields.io/github/stars/ashlrai/webfetch?style=flat&amp;label=Stars&amp;color=3563e9" alt="WebFetch GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/ashlr-core-efficiency"><img src="./assets/ecosystem-logos/core-efficiency-mark.svg" alt="Core Efficiency visual" width="48"></a></td><td><strong>12 · <a href="https://github.com/ashlrai/ashlr-core-efficiency">Core Efficiency</a></strong><br>Shared TypeScript primitives for compact context, token budgets, and repository retrieval in AshlrCode and Ashlr Plugin.</td><td><a href="https://github.com/ashlrai/ashlr-core-efficiency#readme">Project docs</a></td><td><a href="https://github.com/ashlrai/ashlr-core-efficiency"><img src="https://img.shields.io/github/stars/ashlrai/ashlr-core-efficiency?style=flat&amp;label=Stars&amp;color=3563e9" alt="Core Efficiency GitHub stars"></a></td></tr>
 </tbody>
 </table>
 
@@ -83,11 +92,8 @@ Projects are ordered by how they fit the Phantom workflow. Start with Phantom to
 
 
 
-### More tools from AshlrAI
+### Research prototype
 
-- [AshlrCode](https://github.com/ashlrai/ashlrcode): a multi-provider terminal coding agent with saved sessions and MCP.
-- [WebFetch](https://github.com/ashlrai/webfetch): image search with licensing and source metadata.
-- [Core Efficiency](https://github.com/ashlrai/ashlr-core-efficiency): the compact tool primitives behind Ashlr Plugin.
 - [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
 ## Build with us in the open
@@ -135,12 +141,3 @@ Issues and pull requests are welcome on every public repository above.
 [LinkedIn](https://www.linkedin.com/company/ashlrai/)
 
 <p align="center"><sub>© 2026 AshlrAI, Inc. · Virginia, USA · Digital Masonry.</sub></p>
-
-<!--
-PINNED REPOSITORY STRATEGY
-==========================
-Review GitHub's six organization pins against the current product story: Phantom, Phantom Secrets,
-AshlrCode, Morphkit, Locus and Lexicon. The profile and https://verse.ashlr.ai/ecosystem
-link to these six; the page holds the dated counts. Pin changes happen separately in the
-GitHub organization UI.
--->
