@@ -110,8 +110,10 @@ delivery accountability, explicit controls, and client ownership. Three publishe
 
 ## Work with us.
 
-**Mason Wyatt**, **Mason Scofield**, and **Evan Deloria** lead AshlrAI, Inc., a Virginia
-C-corporation incorporated March 2, 2026 and headquartered in Virginia, USA.
+**Mason Wyatt** (CEO), **Mason Scofield** (CTO), and **Evan Deloria** (COO) co-founded AshlrAI.
+**Alex Hollenbeck** builds software with the engineering team and leads The Dev Shack community.
+
+AshlrAI, Inc. is a Virginia C corporation incorporated March 2, 2026.
 
 Have a hard engineering problem, an integration that keeps slipping, or a contribution in mind?
 Issues and pull requests are welcome on every public repository above.
