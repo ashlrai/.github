@@ -4,31 +4,13 @@
 
 <h1 align="center">Ashlr.AI</h1>
 
-<p align="center">
-  <b>Forward-deployed software and AI engineering.</b><br>
-  We embed with enterprise, government-contractor, and funded product teams to connect critical
-  systems,<br>automate the work between them, and ship production software the organization can
-  operate and own.
-</p>
+<p align="center"><b>The open-source engineering fleet behind Ashlr.AI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
 
 <p align="center">
-  <a href="https://ashlr.ai">ashlr.ai</a> &nbsp;/&nbsp;
-  <a href="https://ashlr.ai/work">Selected work</a> &nbsp;/&nbsp;
-  <a href="https://ashlr.ai/developer-tools">Developer tools</a> &nbsp;/&nbsp;
-  <a href="https://ashlr.ai/contact">Build with us</a>
+  <a href="https://phm.dev">Phantom</a> &nbsp;·&nbsp;
+  <a href="#the-open-source-ecosystem">Open-source tools</a> &nbsp;·&nbsp;
+  <a href="#digital-masonry-in-the-real-world">About Ashlr.AI</a>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/based_in-Virginia,_USA-1A2B3C?style=flat" alt="Based in Virginia, USA">
-  <img src="https://img.shields.io/badge/engineering-US--based-2563EB?style=flat" alt="US-based engineering">
-  <img src="https://img.shields.io/badge/open_source-MIT_unless_noted-2563EB?style=flat" alt="Open source, MIT unless noted">
-</p>
-
----
-
-The repositories here are the tools we build for ourselves, released as open source (MIT unless
-noted) because the same problems show up in every engagement. Product work and client work inform each other: the tools
-sharpen the systems we deliver, and real operating problems shape what we build next.
 
 ## Phantom: build the open-source software factory
 
@@ -108,6 +90,8 @@ If a tool belongs in your workflow, open its repo and click **Star**. Contributi
 - [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
 ## Digital Masonry, in the real world.
+
+**Ashlr.AI is a forward-deployed software and AI engineering company.** We embed with enterprises, government contractors, and funded product teams to connect critical systems, automate the work between them, and ship production software they can operate and own. We build the open-source tools above for our own developers and improve them on the problems we run into doing that work.
 
 Engagements run from executive discovery through custom build to embedded partnership, with named
 delivery accountability, explicit controls, and client ownership. Three published examples:
