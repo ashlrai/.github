@@ -30,15 +30,30 @@ The repositories here are the tools we build for ourselves, released as open sou
 noted) because the same problems show up in every engagement. Product work and client work inform each other: the tools
 sharpen the systems we deliver, and real operating problems shape what we build next.
 
-## Phantom is the front door
+## Phantom: build the open-source software factory
 
-[**Phantom**](https://github.com/ashlrai/phantom) is our open-source engineering workbench. It brings eligible coding-agent accounts, local models, and worker machines into one place. Agents can pick up scoped work, share evidence, and hand off between lanes. Model access, publishing, and spending stay within the operator’s configured approvals.
+[**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<p><a href="https://github.com/ashlrai/phantom"><img src="https://img.shields.io/github/stars/ashlrai/phantom?style=flat&amp;label=Stars&amp;color=3563e9" alt="Phantom GitHub stars"></a> &nbsp; <a href="https://phm.dev">Website</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md">Quickstart</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/desktop/README.md#install">Desktop install</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/releases">Releases</a></p>
+<a href="https://phm.dev"><img src="./assets/phantom-software-factory.webp" alt="Phantom product concept: a desktop fleet console with connected computers, a model-routing graph, a pooled capacity view, and a verified change." width="100%"></a>
 
-<a href="https://github.com/ashlrai/phantom"><img src="https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-fleet-demo.png" alt="Phantom Fleet console showing sample assignments and lane capacity; demo data, not live execution." width="100%"></a>
+<sub>AI-generated concept artwork for the Phantom software factory. An illustration of the direction, not a screenshot or a claim that every capability shown is generally available.</sub>
 
-<sub>Project-maintained Fleet screenshot with labeled demo data. The Desktop install guide identifies which releases carry qualified, signed app assets.</sub>
+Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
+
+### Bring the agents and compute you already have
+
+- **Connect computers.** Enroll laptops, desktops, and other eligible workers. See which machines are reachable, what they can run, and which are busy. A machine that stopped reporting should be shown as unknown, not counted as spare capacity.
+- **Pool resources.** Bring together eligible subscription CLIs, API-backed models, cloud sessions, and local models. Work with Claude Code, Codex, Devin, Grokbot, and Cursor where the relevant integration supports it. An integration can be a worker, a handoff path, or a read-only signal, depending on the provider and setup.
+- **Route and balance the work.** Match a task to a model and machine with the right capabilities, permissions, and capacity. The model router and resource load balancer make account limits, machine load, and job priority part of the decision. When a worker stops, the goal is to hand off from a verified checkpoint rather than begin the job again.
+- **Let the fleet improve itself.** Collect what passed, what got blocked, and what had to be redone. Use that evidence to propose changes to prompts, tests, tooling, and Phantom itself. Review and verify those changes before shipping them, then measure whether they helped on the next run. The fleet can propose changes to its own code; it doesn’t expand its own authority.
+
+We run AshlrAI’s own engineering work through Phantom. We want an agent-run engineering organization where people set the mission, choose what the system can use, and step in when it matters. The long-term vision goes beyond our own Macs: imagine thousands of contributors bringing an agent, a subscription, or some spare compute to a shared open-source backlog. If the fleet can turn each run into evidence that makes the next run better, everyone can build on those improvements. That scale is an ambition, not a claim about the network today.
+
+**Start with one repo and the agents you already use.** Add a second machine or model lane when it helps. The companion tools below came out of the same workflow: credentials, identity, voice, Markdown, infrastructure, leaner tool calls, and more. Pick the ones you need; some are separately installed.
+
+<p><a href="https://github.com/ashlrai/phantom"><img src="https://img.shields.io/github/stars/ashlrai/phantom?style=flat&amp;label=Stars&amp;color=3563e9" alt="Phantom GitHub stars"></a> &nbsp; <a href="https://phm.dev">Explore Phantom</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md">Quickstart</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/desktop/README.md#install">Desktop install</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/docs/RESOURCE-POOLS.md">Resource pools</a></p>
+
+<sub>Want to see the current interface? <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the repo’s Fleet screenshot with sample data</a>.</sub>
 
 ## The open-source ecosystem
 
