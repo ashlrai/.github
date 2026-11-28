@@ -17,7 +17,7 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with 362 merges in 24 hours, 28 running sessions, 336 active subagents, a resource pool for subscription, API, SDK, cloud and local capacity, and an owner inbox with the Leader model, context meter, and dictation." width="100%"></a>
+<a href="./assets/portable/phantom-fleet-overview.png"><img src="./assets/portable/phantom-fleet-overview.png" alt="Phantom sample workspace with 362 merges in 24 hours, 28 running sessions, 336 active subagents, a provider-grouped resource pool with separate subscription quotas and organization API credits, CPU and RAM for each worker, and an owner inbox with the Leader model, context meter, and dictation." width="100%"></a>
 
 <sub>Phantom Fleet overview with sample data: 362 merges in 24 hours, 28 running sessions, and 336 active subagents. These are illustrative metrics, not measured throughput or capacity. <a href="./assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
