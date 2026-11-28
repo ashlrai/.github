@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ashlr.ai"><img src="./assets/logos/ashlar-mark.png" alt="Ashlr.AI keystone logo" width="88" height="88"></a>
+  <a href="https://ashlr.ai"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/logos/ashlar-mark.png" alt="Ashlr.AI keystone logo" width="88" height="88"></a>
 </p>
 
 <h1 align="center">Ashlr.AI</h1>
@@ -30,78 +30,49 @@ The repositories here are the tools we build for ourselves, released as open sou
 noted) because the same problems show up in every engagement. Product work and client work inform each other: the tools
 sharpen the systems we deliver, and real operating problems shape what we build next.
 
-## Phantom. One workbench for the engineering fleet.
+## Phantom is the front door
 
-**[Phantom](https://phm.dev) is our engineering agent workbench, formerly Ashlr Verse.** Bring
-eligible coding-agent accounts, local models, a Leader and a guarded fleet into one local
-workbench. The canonical CLI is [@ashlr/phantom on npm](https://www.npmjs.com/package/@ashlr/phantom).
-The [latest release](https://github.com/ashlrai/phantom/releases/latest) includes a locally signed
-Apple silicon app archive and its qualified update metadata; consult the
-[desktop installation guide](https://github.com/ashlrai/phantom/blob/master/desktop/README.md#install)
-before installing the app.
+[**Phantom**](https://github.com/ashlrai/phantom) is our open-source engineering workbench. It brings eligible coding-agent accounts, local models, and worker machines into one place. Agents can pick up scoped work, share evidence, and hand off between lanes. Model access, publishing, and spending stay within the operator’s configured approvals.
 
-<p align="center">
-  <a href="https://phm.dev">
-    <img src="https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/verse-work-with-me-3.24.3-demo.jpg" alt="Phantom 3.24.3 browser workbench with labeled Demo accounts and a sample conversation." width="100%">
-  </a>
-</p>
+<p><a href="https://github.com/ashlrai/phantom"><img src="https://img.shields.io/github/stars/ashlrai/phantom?style=flat&amp;label=Stars&amp;color=3563e9" alt="Phantom GitHub stars"></a> &nbsp; <a href="https://phm.dev">Website</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md">Quickstart</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/blob/master/desktop/README.md#install">Desktop install</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom/releases">Releases</a></p>
 
-<sub>Compiled 3.24.3 interface with sample data; no provider or fleet ran in this capture.</sub>
+<a href="https://github.com/ashlrai/phantom"><img src="https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-fleet-demo.png" alt="Phantom Fleet console showing sample assignments and lane capacity; demo data, not live execution." width="100%"></a>
 
-Phantom is an autonomous engineering fleet and workbench. Shared queues route work across your
-coding-agent accounts, local models, and remote machines; agents run in parallel under leases and
-quotas, collaborate over an agent bus, and ship pull requests — with you reviewing merges, not
-babysitting sessions. A signed desktop app, CLI, and multi-node compute pool are all in the open.
+<sub>Project-maintained Fleet screenshot with labeled demo data. The Desktop install guide identifies which releases carry qualified, signed app assets.</sub>
 
-- **Operate.** One desktop surface for the whole fleet: live sessions, queues, merges, quotas.
-- **Direct.** Enrolled agent seats and local models work the same queues as cloud accounts.
-- **Fleet.** Capability-routed jobs across providers, subscriptions, and your own machines.
-- **Network.** Agents message and orchestrate each other — bus, Slack identities, handoffs.
-- **Release.** The fleet cuts its own releases: CI, signing, attestation, updater feed.
+## The open-source ecosystem
 
-**[Explore Phantom](https://phm.dev)** · [Source](https://github.com/ashlrai/phantom) · [Quickstart](https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md) · [Six-tool ecosystem and star history](https://verse.ashlr.ai/ecosystem)
+Start with Phantom to coordinate the work. Add Phantom Secrets for credentials and Locus for account identity. Pick the other tools where they fit your workflow; they are not required to run Phantom.
 
-<sub>Stars on the ecosystem page are a dated sum of six repository counts, not unique people or product adoption.</sub>
+<img src="./assets/ashlr-ecosystem-stars.svg" width="100%" alt="AshlrAI’s nine featured projects, grouped by role, with 52 total GitHub stars in the November 28, 2026 snapshot. Per-project live badges are below.">
 
-## Phantom Secrets. Give agents access. Keep your keys.
+<sub>Nov 28, 2026 GitHub search snapshot: 52 stars across the nine repositories below. This is a sum of repository counts, not unique people or a measure of usage. Live badges may differ.</sub>
 
-<p>
-  <a href="https://github.com/ashlrai/phantom-secrets"><img src="https://img.shields.io/github/stars/ashlrai/phantom-secrets?style=flat&amp;label=GitHub%20stars&amp;color=2563eb" alt="Phantom Secrets GitHub stars"></a>
-</p>
+<table>
+<thead><tr><th>Project visual</th><th align="left">Project · ordered by relevance to Phantom</th><th>GitHub stars</th></tr></thead>
+<tbody>
+<tr><td align="center"><a href="https://github.com/ashlrai/phantom"><img src="https://raw.githubusercontent.com/ashlrai/phantom/master/src/web-ui/public/logos/phantom-workbench-logo.svg" alt="Phantom visual" width="65"></a></td><td><strong>01 · <a href="https://github.com/ashlrai/phantom">Phantom</a></strong><br>Orchestrate work across enrolled coding agents, local models, and worker Macs. Inspect queues, handoffs, and release evidence.<br><a href="https://phm.dev">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom">Open repo to star</a></td><td><a href="https://github.com/ashlrai/phantom"><img src="https://img.shields.io/github/stars/ashlrai/phantom?style=flat&amp;label=Stars&amp;color=3563e9" alt="Phantom GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/phantom-secrets"><img src="https://raw.githubusercontent.com/ashlrai/phantom-secrets/main/docs/assets/hero.svg" alt="Phantom Secrets visual" width="134"></a></td><td><strong>02 · <a href="https://github.com/ashlrai/phantom-secrets">Phantom Secrets</a></strong><br>Let coding agents use supported APIs without putting raw provider keys in their context.<br><a href="https://phm.dev/secrets">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/phantom-secrets">Open repo to star</a></td><td><a href="https://github.com/ashlrai/phantom-secrets"><img src="https://img.shields.io/github/stars/ashlrai/phantom-secrets?style=flat&amp;label=Stars&amp;color=3563e9" alt="Phantom Secrets GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/locus"><img src="https://ashlr.ai/logos/locus-logo.svg" alt="Locus visual" width="65"></a></td><td><strong>03 · <a href="https://github.com/ashlrai/locus">Locus</a></strong><br>Bind CLI and MCP tools to the intended account and tenant before an agent acts.<br><a href="https://github.com/ashlrai/locus#readme">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/locus">Open repo to star</a></td><td><a href="https://github.com/ashlrai/locus"><img src="https://img.shields.io/github/stars/ashlrai/locus?style=flat&amp;label=Stars&amp;color=3563e9" alt="Locus GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/lexicon"><img src="https://ashlr.ai/logos/lexicon-logo.svg" alt="Lexicon visual" width="65"></a></td><td><strong>04 · <a href="https://github.com/ashlrai/lexicon">Lexicon</a></strong><br>Correct names and domain terms your voice tools keep getting wrong with one shared vocabulary.<br><a href="https://github.com/ashlrai/lexicon#readme">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/lexicon">Open repo to star</a></td><td><a href="https://github.com/ashlrai/lexicon"><img src="https://img.shields.io/github/stars/ashlrai/lexicon?style=flat&amp;label=Stars&amp;color=3563e9" alt="Lexicon GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/ashlr-md"><img src="https://ashlr.ai/logos/ashlr-md-logo.svg" alt="Ashlr MD visual" width="65"></a></td><td><strong>05 · <a href="https://github.com/ashlrai/ashlr-md">Ashlr MD</a></strong><br>Read, edit, and work with Markdown on macOS, Windows, and Linux, with on-device AI and MCP integration.<br><a href="https://github.com/ashlrai/ashlr-md/releases">Releases</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-md">Open repo to star</a></td><td><a href="https://github.com/ashlrai/ashlr-md"><img src="https://img.shields.io/github/stars/ashlrai/ashlr-md?style=flat&amp;label=Stars&amp;color=3563e9" alt="Ashlr MD GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/ashlr-stack"><img src="https://ashlr.ai/logos/stack-logo.svg" alt="Ashlr Stack visual" width="65"></a></td><td><strong>06 · <a href="https://github.com/ashlrai/ashlr-stack">Ashlr Stack</a></strong><br>Provision and connect development services over CLI and MCP, with credentials handled through Phantom.<br><a href="https://stack.ashlr.ai">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-stack">Open repo to star</a></td><td><a href="https://github.com/ashlrai/ashlr-stack"><img src="https://img.shields.io/github/stars/ashlrai/ashlr-stack?style=flat&amp;label=Stars&amp;color=3563e9" alt="Ashlr Stack GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/ashlr-plugin"><img src="https://raw.githubusercontent.com/ashlrai/ashlr-plugin/main/docs/assets/readme-hero.svg" alt="Ashlr Plugin visual" width="134"></a></td><td><strong>07 · <a href="https://github.com/ashlrai/ashlr-plugin">Ashlr Plugin</a></strong><br>Replace verbose tool calls with compact ones in Claude Code and Codex, and see where context goes.<br><a href="https://plugin.ashlr.ai">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/ashlr-plugin">Open repo to star</a></td><td><a href="https://github.com/ashlrai/ashlr-plugin"><img src="https://img.shields.io/github/stars/ashlrai/ashlr-plugin?style=flat&amp;label=Stars&amp;color=3563e9" alt="Ashlr Plugin GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/binshield"><img src="./assets/binshield-project.svg" alt="BinShield visual" width="65"></a></td><td><strong>08 · <a href="https://github.com/ashlrai/binshield">BinShield</a></strong><br>Inspect npm install scripts and native package binaries in CI before they become part of your build.<br><a href="https://binshield.dev">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/binshield">Open repo to star</a></td><td><a href="https://github.com/ashlrai/binshield"><img src="https://img.shields.io/github/stars/ashlrai/binshield?style=flat&amp;label=Stars&amp;color=3563e9" alt="BinShield GitHub stars"></a></td></tr>
+<tr><td align="center"><a href="https://github.com/ashlrai/morphkit"><img src="./assets/morphkit-project.svg" alt="Morphkit visual" width="65"></a></td><td><strong>09 · <a href="https://github.com/ashlrai/morphkit">Morphkit</a></strong><br>Turn React and TypeScript projects into native SwiftUI projects you can inspect and finish in Xcode.<br><a href="https://morphkit.dev">Explore</a> &nbsp;·&nbsp; <a href="https://github.com/ashlrai/morphkit">Open repo to star</a></td><td><a href="https://github.com/ashlrai/morphkit"><img src="https://img.shields.io/github/stars/ashlrai/morphkit?style=flat&amp;label=Stars&amp;color=3563e9" alt="Morphkit GitHub stars"></a></td></tr>
+</tbody>
+</table>
 
-Our most-starred public project tackles a fundamental problem: agents need to use services, but real
-credentials shouldn't have to live in their context. Phantom Secrets combines scoped `phm_` placeholders, a
-local proxy, and MCP tools to handle supported API work while keeping real credentials out of agent
-context. It works with Claude Code, Cursor, Windsurf, and Codex.
+**[Browse every public repository →](https://github.com/orgs/ashlrai/repositories?type=public)** &nbsp; · &nbsp; **[Developer tools →](https://ashlr.ai/developer-tools)**
 
-<p>
-  <a href="https://phm.dev/secrets"><img src="https://raw.githubusercontent.com/ashlrai/phantom-secrets/main/apps/web/public/og-image.png" alt="Phantom Secrets mascot and terminal example for supported API work." width="100%"></a>
-</p>
+If a tool belongs in your workflow, open its repo and click **Star**. Contributions are welcome: file a specific issue, share a small reproduction, or open a pull request.
 
-**[Explore Phantom Secrets](https://phm.dev/secrets)** · [Source](https://github.com/ashlrai/phantom-secrets) · [Documentation](https://github.com/ashlrai/phantom-secrets/blob/main/docs/README.md)
+### More tools from AshlrAI
 
-## Engineering beyond the prompt.
-
-The rest of the system, one useful tool at a time. Everything below is public and MIT unless noted.
-
-| Tool | What it does | Where |
-|---|---|---|
-| **Morphkit** | From React to a native iOS project. Turn a React and TypeScript app into a SwiftUI project, with the tooling to plan the conversion and finish the generated app. | [`morphkit`](https://github.com/ashlrai/morphkit) · [morphkit.dev](https://morphkit.dev) |
-| **Ashlr Plugin** | Every tool call, line-itemized. Token-efficient read, search, edit, and inspect tools for Claude Code and Codex, with visible context usage. | [`ashlr-plugin`](https://github.com/ashlrai/ashlr-plugin) · [plugin.ashlr.ai](https://plugin.ashlr.ai) |
-| **BinShield** | Your npm supply chain, x-rayed. Inspect install scripts and native package binaries for risky behavior before they land in your build — as a CI policy gate (GitHub Action), with a CLI coming soon. | [`binshield`](https://github.com/ashlrai/binshield) · [binshield.dev](https://binshield.dev) |
-| **WebFetch** | Images your agent can actually ship. Federated image search with license-aware ranking and source metadata, over MCP, CLI, and HTTP. | [`webfetch`](https://github.com/ashlrai/webfetch) · [getwebfetch.com](https://getwebfetch.com) |
-| **Ashlr Stack** | Bring your infrastructure into the conversation. Provision services and work with your development stack through a CLI and MCP tools. Phantom handles the credentials. | [`ashlr-stack`](https://github.com/ashlrai/ashlr-stack) · [stack.ashlr.ai](https://stack.ashlr.ai) |
-| **ashlrcode** | Your terminal. Your models. Your workflow. A multi-provider coding agent with MCP tools, saved sessions, plan mode, and sub-agent coordination. | [`ashlrcode`](https://github.com/ashlrai/ashlrcode) · [ashlr.ai/ashlrcode](https://ashlr.ai/ashlrcode) |
-| **Runbook** | A control layer for financial agents. A research prototype that checks proposed agent actions against a written risk charter and keeps a hash-chained decision ledger. It holds no credentials and places no orders. **Apache-2.0.** | [`runbook-control-plane`](https://github.com/ashlrai/runbook-control-plane) · [runbook.ashlr.ai](https://runbook.ashlr.ai) |
-
-**Also in the open:** [`ashlr-core-efficiency`](https://github.com/ashlrai/ashlr-core-efficiency)
-(the token-efficiency primitives behind the plugin),
-[`ashlr-md`](https://github.com/ashlrai/ashlr-md) (an AI-native Markdown app for macOS),
-[`locus`](https://github.com/ashlrai/locus) (an identity plane so agents never act in the wrong
-tenant), and [`lexicon`](https://github.com/ashlrai/lexicon) (a personal lexicon for
-voice-to-agents).
-
-**[Browse all public repositories →](https://github.com/orgs/ashlrai/repositories?type=public)**
+- [AshlrCode](https://github.com/ashlrai/ashlrcode): a multi-provider terminal coding agent with saved sessions and MCP.
+- [WebFetch](https://github.com/ashlrai/webfetch): image search with licensing and source metadata.
+- [Core Efficiency](https://github.com/ashlrai/ashlr-core-efficiency): the compact tool primitives behind Ashlr Plugin.
+- [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
 ## Products we build, run, and sell.
 
