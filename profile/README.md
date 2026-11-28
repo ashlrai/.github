@@ -17,9 +17,9 @@
 
 [**Phantom**](https://github.com/ashlrai/phantom) is an open-source engineering workbench with a bigger goal: **a fleet of coding agents that can run software delivery, improve the tools it uses, and share those improvements in the open.**
 
-<a href="https://phm.dev"><img src="./assets/phantom-fleet-capture.webp" alt="Edited Phantom Fleet capture with the real navigation, agent lanes, messages, and resource panel populated by demo fixtures." width="100%"></a>
+<a href="https://phm.dev"><img src="./assets/phantom-fleet-overview.svg" alt="Phantom concept: a single light workspace showing provider logos, weekly reset times, separate Claude Max and Fable allowances, quota-use trends, active sessions, and three worker machines." width="100%"></a>
 
-<sub>Editorial treatment of a real Phantom Fleet capture, recorded with an isolated demo workspace. No live provider or customer data. [Unedited capture](https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png).</sub>
+<sub>Design concept with sample data. Quotas, resets, sessions, and worker load illustrate the intended experience rather than report live telemetry. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
 
@@ -41,26 +41,6 @@ We run AshlrAI’s own engineering work through Phantom. We want an agent-run en
 <img src="./assets/phantom-fleet-explained.svg" alt="Phantom connects subscription CLIs, APIs, cloud and local models, routes work to eligible workers, hands tasks off, verifies changes, and uses evidence to improve future runs." width="100%">
 
 <sub>Provider marks identify their respective tools. What you can run depends on your setup and permissions. <a href="./assets/phantom-visual-credits.md">Visual credits</a>.</sub>
-
-### What a connected workspace can show
-
-<img src="./assets/phantom-fleet-console.svg" alt="Sample resource dashboard with Claude Code Max and Fable quota windows, OpenAI Codex and Grokbot reset times, local compute, running sessions, and a 24-hour usage history." width="100%">
-
-<sub>Illustrative workspace. Account plans, reset times, percentages, activity, and machine load are examples, not live telemetry. Availability varies by integration.</sub>
-
-<details>
-<summary>See the unedited product screenshots: Fleet and durable agent messages</summary>
-
-The screenshots below were captured from the Phantom UI with isolated sample data.
-
-<table><tr>
-<td><a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png"><img src="https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-fleet-demo.png" width="480" alt="Fleet map captured in the Phantom console with fixture data"></a><br><strong>Fleet map</strong> · Nodes, lanes, and agent work.</td>
-<td><a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-bus-demo.png"><img src="https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-bus-demo.png" width="480" alt="Durable agent messages captured in the Phantom console with fixture data"></a><br><strong>Agent bus</strong> · Task handoffs and durable coordination.</td>
-</tr></table>
-
-[Capture details](https://github.com/ashlrai/phantom/blob/master/docs/images/CAPTURES.md) · [Install Phantom](https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md)
-
-</details>
 
 ## The open-source ecosystem
 
