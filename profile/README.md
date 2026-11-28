@@ -1,15 +1,16 @@
 <p align="center">
-  <a href="https://ashlr.ai"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/logos/ashlar-mark.png" alt="Ashlr.AI keystone logo" width="88" height="88"></a>
+  <a href="https://ashlr.ai"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/logos/ashlar-mark.png" alt="AshlrAI keystone logo" width="88" height="88"></a>
 </p>
 
-<h1 align="center">Ashlr.AI</h1>
+<h1 align="center">AshlrAI</h1>
 
-<p align="center"><b>The open-source engineering fleet behind Ashlr.AI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
+<p align="center"><b>The open-source engineering fleet behind AshlrAI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
 
 <p align="center">
   <a href="https://phm.dev">Phantom</a> &nbsp;·&nbsp;
   <a href="#the-open-source-ecosystem">Open-source tools</a> &nbsp;·&nbsp;
-  <a href="#digital-masonry-in-the-real-world">About Ashlr.AI</a>
+  <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp;
+  <a href="#digital-masonry-in-the-real-world">About AshlrAI</a>
 </p>
 
 ## Phantom: build the open-source software factory
@@ -80,7 +81,7 @@ Projects are ordered by how they fit the Phantom workflow. Start with Phantom to
 
 **[Browse every public repository →](https://github.com/orgs/ashlrai/repositories?type=public)** &nbsp; · &nbsp; **[Developer tools →](https://ashlr.ai/developer-tools)**
 
-If a tool belongs in your workflow, open its repo and click **Star**. Contributions are welcome: file a specific issue, share a small reproduction, or open a pull request.
+
 
 ### More tools from AshlrAI
 
@@ -89,9 +90,21 @@ If a tool belongs in your workflow, open its repo and click **Star**. Contributi
 - [Core Efficiency](https://github.com/ashlrai/ashlr-core-efficiency): the compact tool primitives behind Ashlr Plugin.
 - [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
+## Build with us in the open
+
+[**Join The Dev Shack on Discord →**](https://discord.gg/jBQrSU6XeD) · [**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Find a first issue →**](https://github.com/ashlrai/phantom/labels/good%20first%20issue)
+
+The Dev Shack is the developer community Alex Hollenbeck built around Weyv. We're inviting builders there to try the AshlrAI tools, compare setups, and help decide what to fix next. You don't need an extra machine, a paid model account, or a pull request to get involved.
+
+| Start here | What helps |
+| :--- | :--- |
+| **Try one real task** | [Install Phantom](https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md) and run it on a repo you own. Tell us where the setup was unclear or what got stuck. |
+| **Share what you learn** | Post in The Dev Shack or [open an issue](https://github.com/ashlrai/phantom/issues). Include your OS, provider, and the smallest safe reproduction. Leave out credentials and private code. |
+| **Contribute or star a tool** | Pick a project above, star the repo if you use it, or send a small PR for a fix, test, or documentation improvement. |
+
 ## Digital Masonry, in the real world.
 
-**Ashlr.AI is a forward-deployed software and AI engineering company.** We embed with enterprises, government contractors, and funded product teams to connect critical systems, automate the work between them, and ship production software they can operate and own. We build the open-source tools above for our own developers and improve them on the problems we run into doing that work.
+**AshlrAI is a forward-deployed software and AI engineering company.** We embed with enterprises, government contractors, and funded product teams to connect critical systems, automate the work between them, and ship production software they can operate and own. We build the open-source tools above for our own developers and improve them on the problems we run into doing that work.
 
 Engagements run from executive discovery through custom build to embedded partnership, with named
 delivery accountability, explicit controls, and client ownership. Three published examples:
