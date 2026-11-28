@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://ashlr.ai"><img src="./assets/portable/logos/ashlr-keystone.png" alt="AshlrAI keystone logo" width="64" height="64"></a>
+  <a href="https://ashlr.ai"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/portable/logos/ashlr-wordmark-night.png" alt="AshlrAI" width="144" height="52"></a>
 </p>
 
 <h1 align="center">AshlrAI</h1>
