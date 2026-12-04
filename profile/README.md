@@ -63,6 +63,8 @@ Projects are ordered by how they fit the Phantom workflow. Start with Phantom to
 
 ### Ecosystem pulse
 
+[![AshlrAI ecosystem pulse: recent GitHub stars and forks across the featured projects. Open the dashboard for text totals.](https://ashlr.ai/open-source/github-pulse.svg)](https://ashlr.ai/open-source)
+
 [**See the ecosystem dashboard →**](https://ashlr.ai/open-source) for featured-project and organization-wide totals, growth charts, and project details. [**Browse all public repositories →**](https://github.com/orgs/ashlrai/repositories?type=public)
 
 Stars and forks below refresh from GitHub through cached badges. Select a badge to open its live GitHub list. To star or fork a project yourself, open its repository.
