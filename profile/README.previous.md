@@ -1,3 +1,5 @@
+> Historical profile snapshot. For current team, project, and contact information, see the [live organization profile](./README.md).
+
 <p align="center">
   <a href="https://ashlr.ai"><img src="./assets/logos/ashlar-mark.png" alt="Ashlr.AI keystone logo" width="88" height="88"></a>
 </p>
