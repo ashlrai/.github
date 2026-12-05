@@ -116,8 +116,8 @@ delivery accountability, explicit controls, and client ownership. Three publishe
 
 - **[Cash Margin Partners](https://ashlr.ai/work/cash-margin-partners-platform)** — a multi-tenant
   retail platform connecting commerce, accounting, payments, forecasting, and inventory recovery.
-  Five weeks from contract signature to production; the diagnostic engine launched with 269 passing
-  specifications.
+  Ashlr shipped the first production release in 30 days, compared with other contractors’ 3–6 month
+  estimates, and continues to build with Cash Margin Partners as its engineering partner.
 - **[hyrUP](https://ashlr.ai/work/hyrup-operating-intelligence)** — operating data connected into
   executive dashboards and comparative market intelligence, shaped around the questions leadership
   actually asks.
@@ -129,8 +129,9 @@ delivery accountability, explicit controls, and client ownership. Three publishe
 
 ## Work with us.
 
-**Mason Wyatt** (CEO), **Mason Scofield** (CTO), and **Evan Deloria** (COO) co-founded AshlrAI.
-**Alex Hollenbeck** builds software with the engineering team and leads The Dev Shack community.
+AshlrAI is founder-led. **Mason Wyatt** (CEO) leads product and engineering, and **Evan Deloria** (COO)
+leads operations and client delivery. **Alex Hollenbeck**, senior software engineer, builds production
+software and leads The Dev Shack developer community.
 
 AshlrAI, Inc. is a Virginia C corporation incorporated March 2, 2026.
 
