@@ -22,15 +22,13 @@ jobs:
     steps:
       - name: Fetch Dependabot metadata
         id: metadata
-        uses: dependabot/fetch-metadata@v2
+        uses: dependabot/fetch-metadata@21025c705c08248db411dc16f3619e6b5f9ea21a # v2.5.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: Merge minor/patch updates
         if: steps.metadata.outputs.update-type != 'version-update:semver-major'
-        # Public repos: native auto-merge waits for required checks.
-        # Private repos on the free plan can't enable auto-merge, so fall back
-        # to a direct squash merge.
-        run: gh pr merge --auto --squash "$PR_URL" || gh pr merge --squash "$PR_URL"
+        # The merge waits for required checks (and the merge queue where the repo has one).
+        run: gh pr merge --auto --squash "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
