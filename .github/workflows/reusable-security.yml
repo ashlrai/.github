@@ -4,6 +4,8 @@ name: Reusable Security
 # Callers: see https://github.com/ashlrai/.github
 #
 # Fixes baked in vs. the old per-repo template:
+#   - Every job has a timeout (a hung gitleaks run burned 6 billed hours on a private repo).
+#   - Optional runs-on input lets private repos use self-hosted runners; gitleaks needs Docker so it stays hosted.
 #   - gitleaks runs via the open-source CLI (no paid GITLEAKS_LICENSE).
 #   - Semgrep no longer uses --error (reports findings, doesn't red the run).
 #   - CodeQL + SARIF code-scanning upload run ONLY on public repos
@@ -17,11 +19,16 @@ on:
         description: "True if the calling repo is public (enables CodeQL + SARIF code-scanning upload)."
         type: boolean
         default: false
+      runs-on:
+        description: "JSON runner spec. Private repos pass '[\"self-hosted\",\"ashlr-private\"]' to use the org's self-hosted runners (no billed minutes)."
+        type: string
+        default: '"ubuntu-latest"'
 
 jobs:
   dependency-audit:
     name: Dependency Audit
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON(inputs.runs-on) }}
+    timeout-minutes: 10
     permissions:
       contents: read
     steps:
@@ -48,6 +55,7 @@ jobs:
   secret-detection:
     name: Secret Detection
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: read
     steps:
@@ -61,7 +69,8 @@ jobs:
 
   semgrep:
     name: Semgrep SAST
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON(inputs.runs-on) }}
+    timeout-minutes: 15
     permissions:
       contents: read
       security-events: write
@@ -97,6 +106,7 @@ jobs:
     # paid on private. Only run where it works for free.
     if: ${{ inputs.public }}
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: read
       security-events: write
