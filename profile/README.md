@@ -4,7 +4,7 @@
 
 <h1 align="center">AshlrAI</h1>
 
-<p align="center"><b>The open-source engineering fleet behind AshlrAI.</b><br>Run coding agents across your accounts, models, and machines, and use what each run teaches you to improve the next one.</p>
+<p align="center"><b>Open-source tools for engineering with agents.</b><br>Connect the agents, accounts, and machines you already use. Coordinate work in Phantom, verify the results, and improve how the next run works.</p>
 
 <p align="center">
   <a href="https://github.com/ashlrai/phantom" title="Coordinate coding agents and worker computers"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/portable/project-pills/phantom.png" alt="Phantom" width="95" height="36"></a>
@@ -21,7 +21,7 @@
   <a href="https://github.com/ashlrai/ashlr-core-efficiency" title="Shared tools for context, token budgets, and retrieval"><img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/portable/project-pills/ashlr-core-efficiency.png" alt="Core Efficiency" width="132" height="36"></a>
 </p>
 
-<p align="center"><sub><a href="#the-open-source-ecosystem">Projects &amp; GitHub activity</a> &nbsp;·&nbsp; <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp; <a href="https://ashlr.ai">ashlr.ai</a></sub></p>
+<p align="center"><sub><a href="#the-open-source-ecosystem">Projects &amp; GitHub activity</a> &nbsp;·&nbsp; <a href="#phantom-world-local-preview">Phantom World preview</a> &nbsp;·&nbsp; <a href="#build-with-us-in-the-open">Community</a> &nbsp;·&nbsp; <a href="https://ashlr.ai">ashlr.ai</a></sub></p>
 
 ## Phantom: build the open-source software factory
 
@@ -29,7 +29,7 @@
 
 [![Phantom Fleet sample workspace showing the resource pool, worker capacity, and owner inbox](https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/portable/phantom-fleet-overview.png)](https://github.com/ashlrai/.github/blob/main/profile/assets/portable/phantom-fleet-overview.png)
 
-<sub>Phantom Fleet overview with sample data: 362 merges in 24 hours, 28 running sessions, and 336 active subagents. These are illustrative metrics, not measured throughput or capacity. <a href="https://github.com/ashlrai/.github/blob/main/profile/assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
+<sub>Phantom Fleet overview with sample data, not measured throughput or capacity. <a href="https://github.com/ashlrai/.github/blob/main/profile/assets/portable/phantom-fleet-overview.png">Open full-size overview</a>. <a href="https://github.com/ashlrai/phantom/blob/master/docs/images/phantom-fleet-demo.png">See the current Fleet capture</a>.</sub>
 
 Coding agents are getting good at writing code. The hard part when you run a fleet is keeping the work moving: which machine has room, which account has quota, who owns the task, what to do when a session stops, and how to know a change is ready to ship. Phantom brings those decisions into one workbench instead of leaving them scattered across terminals, dashboards, and provider apps.
 
@@ -56,6 +56,14 @@ We run AshlrAI’s own engineering work through Phantom. We want an agent-run en
 [Open the workflow diagram directly](https://github.com/ashlrai/.github/blob/main/profile/assets/portable/phantom-fleet-explained.png) · Connect → route → verify → improve.
 
 <sub>Provider marks identify their respective tools. What you can run depends on your setup and permissions. <a href="https://github.com/ashlrai/.github/blob/main/profile/assets/phantom-visual-credits.md">Visual credits</a>.</sub>
+
+### Phantom World: local preview
+
+[**Phantom World**](https://github.com/ashlrai/phantom-world) is an open-source 3D companion to Phantom. Try the first chapter locally, solo or with a second player, and follow the evidence behind a recorded engineering change. Phantom is the workbench that runs the work; World is the place to explore how it happened.
+
+The preview uses a recorded public run by default. An optional local observer can display selected read-only data. It is still in development, not a hosted multiplayer service or a live public fleet stream.
+
+**[Explore the repo and local quickstart →](https://github.com/ashlrai/phantom-world#readme)**
 
 ## The open-source ecosystem
 
@@ -89,54 +97,33 @@ Stars and forks below refresh from GitHub through cached badges. Select a badge 
 
 **[Browse every public repository →](https://github.com/orgs/ashlrai/repositories?type=public)** &nbsp; · &nbsp; **[Developer tools →](https://ashlr.ai/developer-tools)**
 
-
-
 ### Research prototype
 
 - [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
 ## Build with us in the open
 
-[**Join The Dev Shack on Discord →**](https://discord.gg/jBQrSU6XeD) · [**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Find a first issue →**](https://github.com/ashlrai/phantom/labels/good%20first%20issue) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
+[**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Browse open issues →**](https://github.com/ashlrai/phantom/issues) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
 
-The Dev Shack is the developer community Alex Hollenbeck built around Weyv. We're inviting builders there to try the AshlrAI tools, compare setups, and help decide what to fix next. You don't need an extra machine, a paid model account, or a pull request to get involved.
+Try a tool on a real task, compare approaches in a public issue, or improve a small part of the workflow. You don’t need an extra machine, a paid account, or a pull request to give useful feedback.
 
 | Start here | What helps |
 | :--- | :--- |
 | **Try one real task** | [Install Phantom](https://github.com/ashlrai/phantom/blob/master/docs/QUICKSTART.md) and run it on a repo you own. Tell us where the setup was unclear or what got stuck. |
-| **Share what you learn** | Post in The Dev Shack or [open an issue](https://github.com/ashlrai/phantom/issues). Include your OS, provider, and the smallest safe reproduction. Leave out credentials and private code. |
+| **Share what you learn** | [Open an issue](https://github.com/ashlrai/phantom/issues). Include your OS, provider, and the smallest safe reproduction. Leave out credentials and private code. |
 | **Contribute or star a tool** | Pick a project above, star the repo if you use it, or send a small PR for a fix, test, or documentation improvement. |
 
-## Digital Masonry, in the real world.
+## From open-source tools to production software
 
-**AshlrAI is a forward-deployed software and AI engineering company.** We embed with enterprises, government contractors, and funded product teams to connect critical systems, automate the work between them, and ship production software they can operate and own. We build the open-source tools above for our own developers and improve them on the problems we run into doing that work.
-
-Engagements run from executive discovery through custom build to embedded partnership, with named
-delivery accountability, explicit controls, and client ownership. Three published examples:
-
-- **[Cash Margin Partners](https://ashlr.ai/work/cash-margin-partners-platform)** — a multi-tenant
-  retail platform connecting commerce, accounting, payments, forecasting, and inventory recovery.
-  Ashlr shipped the first production release in 30 days, compared with other contractors’ 3–6 month
-  estimates, and continues to build with Cash Margin Partners as its engineering partner.
-- **[hyrUP](https://ashlr.ai/work/hyrup-operating-intelligence)** — operating data connected into
-  executive dashboards and comparative market intelligence, shaped around the questions leadership
-  actually asks.
-- **[JMU ETA & GCFE](https://ashlr.ai/work/jmu-eta-ai-education)** — guest instruction for two
-  Entrepreneurship Through Acquisition cohorts on assessing AI opportunities and turning them into
-  responsible implementation plans, taught from systems already in production.
+AshlrAI is a founder-led software and AI engineering company. We work alongside client teams to connect systems, automate the work between them, and build software they can operate and own. We improve our open-source tools on problems we encounter in that work.
 
 **[See selected work →](https://ashlr.ai/work)**
 
-## Work with us.
+## Work with us
 
-AshlrAI is founder-led. **Mason Wyatt** (CEO) leads product and engineering, and **Evan Deloria** (COO)
-leads operations and client delivery. **Alex Hollenbeck**, senior software engineer, builds production
-software and leads The Dev Shack developer community.
+**Mason Wyatt** (co-founder and CEO) leads product and engineering. **Evan Deloria** (co-founder and COO) leads operations and client delivery.
 
-AshlrAI, Inc. is a Virginia C corporation incorporated March 2, 2026.
-
-Have a hard engineering problem, an integration that keeps slipping, or a contribution in mind?
-Issues and pull requests are welcome on every public repository above.
+Need help with a software build, modernization, or integration? Talk directly with the team. For open-source feedback and contributions, use the relevant repository above.
 
 **[Talk to us](https://ashlr.ai/contact)** · [support@ashlr.ai](mailto:support@ashlr.ai) ·
 [Meet the team](https://ashlr.ai/about) ·
