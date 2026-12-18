@@ -103,9 +103,9 @@ Stars and forks below refresh from GitHub through cached badges. Select a badge 
 
 ## Build with us in the open
 
-[**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Browse open issues →**](https://github.com/ashlrai/phantom/issues) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
+[**Join Ashlr Engineering Lab on Discord →**](https://discord.gg/rtBcPuDJxG) · [**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Browse open issues →**](https://github.com/ashlrai/phantom/issues) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
 
-Try a tool on a real task, compare approaches in a public issue, or improve a small part of the workflow. You don’t need an extra machine, a paid account, or a pull request to give useful feedback.
+Join the lab to share a build, get a second pair of eyes, or compare agent setups. Try a tool on a real task, compare approaches in a public issue, or improve a small part of the workflow. You don’t need an extra machine, a paid account, or a pull request to give useful feedback.
 
 | Start here | What helps |
 | :--- | :--- |
