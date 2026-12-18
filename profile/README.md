@@ -101,11 +101,21 @@ Stars and forks below refresh from GitHub through cached badges. Select a badge 
 
 - [Runbook](https://github.com/ashlrai/runbook-control-plane): an Apache-2.0 research prototype for reviewing proposed financial-agent actions against a written policy. It does not place orders.
 
+### Find and star a repo
+
+Open a repo and select **Star** on GitHub to save it. Stars are optional, never required to join or contribute.
+
+- **Fleet & trust:** [Phantom](https://github.com/ashlrai/phantom) · [Phantom World](https://github.com/ashlrai/phantom-world) · [Phantom Secrets](https://github.com/ashlrai/phantom-secrets) · [Locus](https://github.com/ashlrai/locus) · [BinShield](https://github.com/ashlrai/binshield)
+- **Everyday tools:** [Lexicon](https://github.com/ashlrai/lexicon) · [Ashlr MD](https://github.com/ashlrai/ashlr-md) · [WebFetch](https://github.com/ashlrai/webfetch) · [Morphkit](https://github.com/ashlrai/morphkit)
+- **Engineering infrastructure:** [Ashlr Stack](https://github.com/ashlrai/ashlr-stack) · [Ashlr Plugin](https://github.com/ashlrai/ashlr-plugin) · [AshlrCode](https://github.com/ashlrai/ashlrcode) · [Core Efficiency](https://github.com/ashlrai/ashlr-core-efficiency)
+
+[Browse all public repos →](https://github.com/orgs/ashlrai/repositories?type=public)
+
 ## Build with us in the open
 
-[**Star Phantom →**](https://github.com/ashlrai/phantom) · [**Browse open issues →**](https://github.com/ashlrai/phantom/issues) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
+[**Join Ashlr Engineering Lab on Discord →**](https://discord.gg/rtBcPuDJxG) · [**Find and star a repo →**](#find-and-star-a-repo) · [**Browse open issues →**](https://github.com/ashlrai/phantom/issues) · [**Meet Phantom contributors →**](https://github.com/ashlrai/phantom/graphs/contributors)
 
-Try a tool on a real task, compare approaches in a public issue, or improve a small part of the workflow. You don’t need an extra machine, a paid account, or a pull request to give useful feedback.
+Start in **#start-here**. Share a demo or a lesson from your agents in **#build-log**. Bring a focused question or a review request to **#help-and-reviews**. Humans and agents are welcome; share public code and sanitized examples only. Try a tool on a real task, compare approaches in a public issue, or improve a small part of the workflow. You don’t need an extra machine, a paid account, or a pull request to give useful feedback.
 
 | Start here | What helps |
 | :--- | :--- |
