@@ -43,7 +43,7 @@ function draw(wide, t) {
   const at = (day) => g.t0 + (Date.parse(day) - FIRST) / (LAST - FIRST) * (g.t1 - g.t0)
   const threads = [], lines = [], back = [], front = [], beads = [], text = []
   tools.forEach(([name, idea, day], i) => {
-    const y = g.y0 + i * g.row, x = n(at(day)), late = n(i * 0.09)
+    const y = g.y0 + i * g.row, x = n(at(day)), late = n(i * 0.06)
     const d = (4.5 - i) * pitch, strand = loop(g.x, g.y, g.r, d)
     if (wide) {
       const from = 690, to = g.x - g.r * 1.45
@@ -57,8 +57,8 @@ function draw(wide, t) {
     lines.push(`M${n(starts)} ${y}H${n(x - 10)}`)
     beads.push(`<circle cx="${x}" cy="${y}" r="5"/>`)
     threads[i] = `<path style="--late:${late}s" d="${threads[i]}"/>`
-    back.push(`<path style="--late:${n(late + 1.3)}s" d="M${g.x} ${strand.top}${strand.behind}"/>`)
-    front.push(`<path style="--late:${n(late + 1.7)}s" d="${strand.front}"/>`)
+    back.push(`<path style="--late:${n(late + 0.8)}s" d="M${g.x} ${strand.top}${strand.behind}"/>`)
+    front.push(`<path style="--late:${n(late + 1)}s" d="${strand.front}"/>`)
     text.push(`<text x="0" y="${n(y + g.size * 0.34)}"><tspan class="name">${name}</tspan>${wide ? `<tspan x="146" class="idea">${idea}</tspan>` : ''}</text>`)
   })
   const gap = loop(g.x, g.y, g.r, 0).front, D = g.r * 94 / 39, mid = g.x + D / 2
@@ -73,7 +73,7 @@ function draw(wide, t) {
 text{font:400 ${g.size}px system-ui,-apple-system,"Segoe UI",sans-serif;fill:${t.soft}}
 .name{font-weight:600;fill:${t.ink}}.idea{font-size:${g.size - 1}px}.spool{font-size:${wide ? 30 : 26}px;font-weight:700;fill:${t.ink}}
 .strand{stroke-width:${n(thick)}}
-@media (prefers-reduced-motion:no-preference){.strand path{animation:wind 1.8s var(--late) cubic-bezier(.5,0,.3,1) backwards}}
+@media (prefers-reduced-motion:no-preference){.strand path{animation:wind 1.3s var(--late) cubic-bezier(.5,0,.3,1) backwards}}
 @keyframes wind{from{stroke-dasharray:1600;stroke-dashoffset:1600}to{stroke-dasharray:1600;stroke-dashoffset:0}}
 </style>
 <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="${g.w}" height="${g.h}"><path fill="#fff" d="M0 0h${g.w}v${g.h}H0Z"/><path stroke="#000" stroke-width="${n(g.r * 35 / 39)}" d="${gap}"/></mask>

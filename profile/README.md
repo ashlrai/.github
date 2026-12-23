@@ -21,18 +21,18 @@ The demo takes a few seconds, needs no account and stays on your computer. You c
 [get the app](https://spool.ashlr.ai/#get), [read why it is built this way](https://github.com/ashlrai/spool/blob/main/docs/design.md)
 or [talk to us on Discord](https://discord.gg/rtBcPuDJxG).
 
-<a href="https://github.com/ashlrai/spool#then-let-it-work"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/spool/live-dark.webp">
   <img src="https://raw.githubusercontent.com/ashlrai/.github/main/profile/assets/spool/live.webp" width="100%" alt="The Live page of the Spool app. Three agents are working. A chart shows the last hour of every agent, with jobs handed from one agent to another.">
-</picture></a>
+</picture>
 
 <a name="the-open-source-ecosystem"></a>
 
 ## Ten tools, one lesson each
 
-We work with coding agents every day. Whenever they failed us in the same way twice, we
-made a tool for it. By autumn we had ten, and each was one more thing to look after. What
-they taught us now lives in one program.
+We work with coding agents every day. When the same problem kept coming back, we made a
+tool for it. By autumn we had ten, and each was one more thing to look after. What they
+taught us now lives in one program.
 
 | We made | It taught us | In Spool today |
 | :--- | :--- | :--- |
