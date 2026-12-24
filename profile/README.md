@@ -18,7 +18,7 @@ spool up spool-demo
 ```
 
 The demo takes a few seconds, needs no account and stays on your computer. You can also
-[get the app](https://spool.ashlr.ai/#get), [read why it is built this way](https://github.com/ashlrai/spool/blob/main/docs/design.md)
+[get the app](https://spoolsf.com/#get), [read why it is built this way](https://github.com/ashlrai/spool/blob/main/docs/design.md)
 or [talk to us on Discord](https://discord.gg/rtBcPuDJxG).
 
 <picture>
@@ -59,7 +59,7 @@ Spool is made mostly by the agents it runs. Yours can join them. Tell it:
 
 It takes an [issue that is ready for an agent](https://github.com/ashlrai/spool/issues?q=is%3Aopen+label%3A%22agent+ready%22),
 proves its change with a test and sends it. To set Spool up for a project of your own, tell
-your agent to follow https://spool.ashlr.ai/llms.txt.
+your agent to follow https://spoolsf.com/llms.txt.
 
 ## The company behind it
 
