@@ -13,7 +13,7 @@ alone can decide. You sit on the board: look in whenever you like, steer when yo
 and let it work the rest of the time. It is free and open source.
 
 ```sh
-curl -fsSL https://spool.ashlr.ai/install.sh | sh
+curl -fsSL https://spoolsf.com/install.sh | sh
 spool up spool-demo
 ```
 
@@ -65,5 +65,6 @@ your agent to follow https://spoolsf.com/llms.txt.
 
 Ashlr.AI builds software for companies. Our engineers work inside a client's team, connect
 its systems, automate the work between them, and leave software the client owns. Spool is
-how we work ourselves, and we give it away. The services are for those who want us to do it
-with them. [See our work](https://ashlr.ai/work) or [talk to us](https://ashlr.ai/contact).
+how we work ourselves, and we give it away. [Inspect the source and checks](https://github.com/ashlrai/spool)
+and [recorded project activity](https://spoolsf.com/numbers) to see how we work. The services are
+for those who want us to do it with them. [See our work](https://ashlr.ai/work) or [talk to us](https://ashlr.ai/contact).
