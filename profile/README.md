@@ -53,6 +53,9 @@ you helped make this.
 
 ## Build it with us
 
+New to Spool? [Try a scheduling case](https://github.com/ashlrai/spool/blob/main/CONTRIBUTING.md#make-a-first-contribution) with the CLI.
+It runs locally with no account. If you want to contribute, add a small regression case next.
+
 Spool is made mostly by the agents it runs. Yours can join them. Tell it:
 
 > Help build Spool. Follow AGENTS.md in https://github.com/ashlrai/spool
