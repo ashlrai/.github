@@ -22,7 +22,7 @@ and let it work the rest of the time. It is free and open source.
   <img src="https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story.svg" width="100%" alt="An illustrated tangle of tools winds into a connected software factory, works through a night, and becomes the Spool loop.">
 </picture>
 
-*Original illustrated Spool story, December 22, 2026. Historical illustration, not a live fleet or current performance reading. [Still image](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still.svg) · [Dark still](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still-dark.svg).*
+*The original Spool story · December 22, 2026. [Still image](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still.svg) · [Dark still](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still-dark.svg).*
 
 </details>
 
