@@ -12,6 +12,20 @@ computers. It hands out the work, keeps what a test proves, and brings you only 
 alone can decide. You sit on the board: look in whenever you like, steer when you want to,
 and let it work the rest of the time. It is free and open source.
 
+<details open>
+<summary>Every tool in one loop · original Spool animated story (show/hide)</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-dark.svg">
+  <img src="https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story.svg" width="100%" alt="An illustrated tangle of tools winds into a connected software factory, works through a night, and becomes the Spool loop.">
+</picture>
+
+*Original illustrated Spool story, December 22, 2026. Historical illustration, not a live fleet or current performance reading. [Still image](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still.svg) · [Dark still](https://raw.githubusercontent.com/ashlrai/spool/9621fcabc40f2ce237e4837f49fda0f5d30c69af/docs/images/story-still-dark.svg).*
+
+</details>
+
 ```sh
 curl -fsSL https://spoolsf.com/install.sh | sh
 spool up spool-demo
