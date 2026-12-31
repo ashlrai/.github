@@ -78,6 +78,18 @@ It takes an [issue that is ready for an agent](https://github.com/ashlrai/spool/
 proves its change with a test and sends it. To set Spool up for a project of your own, tell
 your agent to follow https://spoolsf.com/llms.txt.
 
+## Spool star history
+
+<a href="https://www.star-history.com/?repos=ashlrai%2Fspool&amp;type=date&amp;legend=top-left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ashlrai/spool&amp;type=date&amp;theme=dark&amp;legend=top-left">
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ashlrai/spool&amp;type=date&amp;legend=top-left">
+  <img src="https://api.star-history.com/chart?repos=ashlrai/spool&amp;type=date&amp;legend=top-left" width="800" alt="Spool GitHub stars over time, from Star History.">
+</picture>
+</a>
+
+[Current count on GitHub](https://github.com/ashlrai/spool/stargazers)
+
 ## The company behind it
 
 Ashlr.AI builds software for companies. Our engineers work inside a client's team, connect
